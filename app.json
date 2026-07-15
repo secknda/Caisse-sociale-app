@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Caisse Sociale Gade Ndemba",
+    "slug": "caisse-sociale-gade-ndemba",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B3A6B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.gadendemba.caissesociale",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Utilisé pour déverrouiller l'application avec Face ID."
+      }
+    },
+    "android": {
+      "package": "com.gadendemba.caissesociale",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B3A6B"
+      },
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Utilisé pour déverrouiller l'application avec Face ID."
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar"
+    ]
+  }
+}
